@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+<rect width="900" height="1200" fill="#f6f1e8"/>
+<circle cx="730" cy="165" r="190" fill="#f8f5ed" opacity=".08"/>
+<circle cx="150" cy="980" r="210" fill="#f8f5ed" opacity=".08"/>
+<path d="M0 0H900V1200H0Z" fill="none" stroke="#10100f" stroke-width="2" opacity=".05"/>
+<path d="M330 300 L245 365 L185 500 L260 560 L300 500 L300 850 L600 850 L600 500 L640 560 L715 500 L655 365 L570 300 L520 355 Q450 390 380 355 Z" fill="#f8f5ed"/><path d="M380 355 Q450 415 520 355" fill="none" stroke="#d8d2c6" stroke-width="18" opacity=".62"/><rect x="360" y="565" width="180" height="28" fill="#d8d2c6" opacity=".25"/>
+<text x="56" y="1028" font-family="Arial, sans-serif" font-size="26" font-weight="900" letter-spacing="5" fill="#10100f">LEMAIRE</text>
+<text x="56" y="1075" font-family="Arial, sans-serif" font-size="32" font-weight="600" letter-spacing="1" fill="#10100f">White Soft Collar Shirt</text>
+<text x="56" y="1122" font-family="Arial, sans-serif" font-size="18" font-weight="900" letter-spacing="6" fill="#10100f" opacity=".45">TOPS / WHITE</text>
+</svg>

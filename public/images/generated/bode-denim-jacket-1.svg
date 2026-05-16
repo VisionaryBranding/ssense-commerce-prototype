@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+<rect width="900" height="1200" fill="#f6f1e8"/>
+<circle cx="730" cy="165" r="190" fill="#244564" opacity=".08"/>
+<circle cx="150" cy="980" r="210" fill="#244564" opacity=".08"/>
+<path d="M0 0H900V1200H0Z" fill="none" stroke="#10100f" stroke-width="2" opacity=".05"/>
+<path d="M300 285 L215 400 L200 830 L405 850 L450 430 L495 850 L700 830 L685 400 L600 285 Q450 360 300 285 Z" fill="#244564"/><path d="M450 430 L450 850" stroke="#88a6bd" stroke-width="12" opacity=".42"/><rect x="265" y="620" width="100" height="70" fill="#88a6bd" opacity=".16"/><rect x="535" y="620" width="100" height="70" fill="#88a6bd" opacity=".16"/>
+<text x="56" y="1028" font-family="Arial, sans-serif" font-size="26" font-weight="900" letter-spacing="5" fill="#10100f">BODE</text>
+<text x="56" y="1075" font-family="Arial, sans-serif" font-size="32" font-weight="600" letter-spacing="1" fill="#10100f">Blue Washed Denim Jacket</text>
+<text x="56" y="1122" font-family="Arial, sans-serif" font-size="18" font-weight="900" letter-spacing="6" fill="#10100f" opacity=".45">OUTERWEAR / INDIGO</text>
+</svg>

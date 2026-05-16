@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+<rect width="900" height="1200" fill="#f6f1e8"/>
+<circle cx="730" cy="165" r="190" fill="#111111" opacity=".08"/>
+<circle cx="150" cy="980" r="210" fill="#111111" opacity=".08"/>
+<path d="M0 0H900V1200H0Z" fill="none" stroke="#10100f" stroke-width="2" opacity=".05"/>
+<path d="M195 610 Q330 560 510 610 Q620 645 720 720 Q745 755 700 782 L260 782 Q180 775 160 725 Q150 665 195 610 Z" fill="#111111"/><path d="M300 590 Q380 430 500 480 Q545 505 575 630" fill="#111111" opacity=".88"/><path d="M235 785 L725 785" stroke="#3a3a34" stroke-width="28" stroke-linecap="round" opacity=".72"/><path d="M380 605 L540 655" stroke="#3a3a34" stroke-width="11" opacity=".52"/>
+<text x="56" y="1028" font-family="Arial, sans-serif" font-size="26" font-weight="900" letter-spacing="5" fill="#10100f">RICK OWENS</text>
+<text x="56" y="1075" font-family="Arial, sans-serif" font-size="32" font-weight="600" letter-spacing="1" fill="#10100f">Black High-Top Sneakers</text>
+<text x="56" y="1122" font-family="Arial, sans-serif" font-size="18" font-weight="900" letter-spacing="6" fill="#10100f" opacity=".45">SHOES / BLACK</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+<rect width="900" height="1200" fill="#f6f1e8"/>
+<circle cx="730" cy="165" r="190" fill="#8b5e3c" opacity=".08"/>
+<circle cx="150" cy="980" r="210" fill="#8b5e3c" opacity=".08"/>
+<path d="M0 0H900V1200H0Z" fill="none" stroke="#10100f" stroke-width="2" opacity=".05"/>
+<path d="M330 260 L570 260 L610 850 L495 850 L455 450 L405 850 L290 850 Z" fill="#8b5e3c"/><path d="M450 270 L450 850" stroke="#fffaf0" stroke-width="10" opacity=".32"/><path d="M335 340 Q450 385 565 340" fill="none" stroke="#fffaf0" stroke-width="11" opacity=".25"/>
+<text x="56" y="1028" font-family="Arial, sans-serif" font-size="26" font-weight="900" letter-spacing="5" fill="#10100f">LEMAIRE</text>
+<text x="56" y="1075" font-family="Arial, sans-serif" font-size="32" font-weight="600" letter-spacing="1" fill="#10100f">Brown Wide-Leg Cotton Trousers</text>
+<text x="56" y="1122" font-family="Arial, sans-serif" font-size="18" font-weight="900" letter-spacing="6" fill="#10100f" opacity=".45">BOTTOMS / BROWN</text>
+</svg>
