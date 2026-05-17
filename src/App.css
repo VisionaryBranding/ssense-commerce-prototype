@@ -2701,3 +2701,63 @@
     object-position: center 35%;
   }
 }
+
+
+/* FINAL Shop by Mood card fix: clean editorial card treatment */
+.intent-grid .intent-card,
+.intent-card {
+  position: relative !important;
+  isolation: isolate !important;
+  overflow: hidden !important;
+  background: #090908 !important;
+}
+
+.intent-grid .intent-card img,
+.intent-card img {
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  transform: scale(1.03) !important;
+  filter: brightness(0.68) contrast(1.08) saturate(0.9) !important;
+}
+
+.intent-grid .intent-card::before,
+.intent-card::before {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 1 !important;
+  pointer-events: none !important;
+  background:
+    linear-gradient(180deg, rgba(0,0,0,0.04) 0%, rgba(0,0,0,0.18) 46%, rgba(0,0,0,0.86) 100%),
+    linear-gradient(90deg, rgba(0,0,0,0.18), rgba(0,0,0,0.02)) !important;
+}
+
+.intent-grid .intent-card > :not(img),
+.intent-card > :not(img) {
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+.intent-grid .intent-card h3,
+.intent-card h3 {
+  color: #fffaf0 !important;
+  text-shadow: 0 3px 18px rgba(0,0,0,0.85) !important;
+}
+
+.intent-grid .intent-card p,
+.intent-card p {
+  color: rgba(255,250,240,0.88) !important;
+  text-shadow: 0 2px 14px rgba(0,0,0,0.8) !important;
+}
+
+@media (min-width: 900px) {
+  .intent-grid .intent-card,
+  .intent-card {
+    min-height: 460px !important;
+  }
+}
