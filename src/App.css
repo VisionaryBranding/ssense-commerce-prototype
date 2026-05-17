@@ -2604,3 +2604,100 @@
     flex-basis: 46px !important;
   }
 }
+
+
+/* Mood card cleanup: removes visual clash from generated SVG labels */
+.intent-card,
+.mood-card,
+.path-card {
+  position: relative;
+  overflow: hidden;
+  background: #0b0b09;
+}
+
+.intent-card img,
+.mood-card img,
+.path-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 38%;
+  filter: brightness(0.72) contrast(1.04) saturate(0.78);
+  transform: scale(1.045);
+}
+
+.intent-card::before,
+.mood-card::before,
+.path-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(0,0,0,0.04) 0%, rgba(0,0,0,0.08) 44%, rgba(0,0,0,0.72) 100%),
+    linear-gradient(90deg, rgba(0,0,0,0.16), rgba(0,0,0,0.02));
+}
+
+/* Cover the baked-in product label area from the generated SVGs. */
+.intent-card::after,
+.mood-card::after,
+.path-card::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 118px;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(8,8,7,0) 0%, rgba(8,8,7,0.86) 45%, rgba(8,8,7,0.98) 100%);
+}
+
+.intent-card > *,
+.mood-card > *,
+.path-card > * {
+  position: relative;
+  z-index: 3;
+}
+
+.intent-card h3,
+.mood-card h3,
+.path-card h3 {
+  text-shadow: 0 2px 18px rgba(0,0,0,0.65);
+}
+
+.intent-card p,
+.mood-card p,
+.path-card p {
+  color: rgba(255,250,240,0.84);
+  text-shadow: 0 2px 12px rgba(0,0,0,0.55);
+}
+
+@media (min-width: 900px) {
+  .intent-card,
+  .mood-card,
+  .path-card {
+    min-height: 460px;
+  }
+
+  .intent-card h3,
+  .mood-card h3,
+  .path-card h3 {
+    margin-bottom: 10px;
+  }
+}
+
+@media (max-width: 640px) {
+  .intent-card::after,
+  .mood-card::after,
+  .path-card::after {
+    height: 105px;
+  }
+
+  .intent-card img,
+  .mood-card img,
+  .path-card img {
+    object-position: center 35%;
+  }
+}
